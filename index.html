@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<!-- saved from url=(0162)file:///C:/Users/Admin/Downloads/%EB%A0%8C%ED%83%88%205%EB%8C%80%20%EC%9D%B4%EC%83%81%20%EC%9E%90%EC%B2%B4%20%ED%8C%90%EB%8B%A8%20%EB%A9%94%EB%89%B4%EC%96%BC.html -->
+<html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>렌탈 5대 이상 상담사 자체 판단 매뉴얼</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+            background: #f5f6f8;
+            padding: 32px 16px;
+            color: #2c3038;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+            overflow: hidden;
+        }
+        
+        /* 헤더 */
+        .header {
+            background: white;
+            padding: 40px 48px 32px;
+            border-bottom: 1px solid #e8eaed;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a1d23;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+        
+        .header-rules {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        
+        .rule-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 14px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+        
+        .rule-chip.ok {
+            background: #ecfdf5;
+            color: #047857;
+        }
+        
+        .rule-chip.ng {
+            background: #fef2f2;
+            color: #b91c1c;
+        }
+        
+        .rule-chip strong {
+            font-weight: 700;
+            font-size: 15px;
+        }
+        
+        /* 콘텐츠 */
+        .content {
+            padding: 40px 48px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section:last-child {
+            margin-bottom: 0;
+        }
+        
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #f1f3f5;
+        }
+        
+        .section-icon {
+            font-size: 20px;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1a1d23;
+        }
+        
+        .section-subtitle {
+            font-size: 13px;
+            color: #6b7280;
+            margin-left: auto;
+        }
+        
+        /* 체크 카드 그리드 */
+        .check-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+        }
+        
+        .check-grid.single {
+            grid-template-columns: 1fr;
+        }
+        
+        .check-card {
+            background: #fafbfc;
+            border: 1px solid #e8eaed;
+            border-radius: 12px;
+            padding: 20px 22px;
+            transition: all 0.15s ease;
+        }
+        
+        .check-card:hover {
+            border-color: #c7d2fe;
+            background: white;
+            box-shadow: 0 2px 8px rgba(67, 56, 202, 0.08);
+        }
+        
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+        
+        .card-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            background: #4338ca;
+            color: white;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+        
+        .card-title {
+            font-size: 15px;
+            font-weight: 700;
+            color: #1a1d23;
+            line-height: 1.4;
+        }
+        
+        .card-body {
+            font-size: 14px;
+            color: #374151;
+            line-height: 1.75;
+        }
+        
+        .card-body .item {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            padding: 3px 0;
+        }
+        
+        .card-body .item-text {
+            flex: 1;
+        }
+        
+        .tag {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 24px;
+            padding: 1px 8px;
+            border-radius: 5px;
+            font-size: 12px;
+            font-weight: 700;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        
+        .tag.ok {
+            background: #d1fae5;
+            color: #065f46;
+        }
+        
+        .tag.ng {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+        
+        .tag.next {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+        
+        .examples {
+            margin-top: 12px;
+            padding: 12px 14px;
+            background: white;
+            border-left: 3px solid #c7d2fe;
+            border-radius: 4px;
+            font-size: 13px;
+            color: #4b5563;
+        }
+        
+        .examples .ex-item {
+            padding: 2px 0;
+            line-height: 1.6;
+        }
+        
+        .examples .ex-item.ok::before {
+            content: "✓ ";
+            color: #059669;
+            font-weight: 700;
+        }
+        
+        .examples .ex-item.ng::before {
+            content: "✗ ";
+            color: #dc2626;
+            font-weight: 700;
+        }
+        
+        /* 위험 신호 박스 */
+        .alert-card {
+            background: #fef2f2;
+            border: 1px solid #fecaca;
+            border-radius: 12px;
+            padding: 20px 22px;
+        }
+        
+        .alert-card .card-header {
+            margin-bottom: 12px;
+        }
+        
+        .alert-card .card-num {
+            background: #dc2626;
+        }
+        
+        .alert-card .card-title {
+            color: #991b1b;
+        }
+        
+        .alert-card .alert-desc {
+            font-size: 13px;
+            color: #b91c1c;
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        
+        .alert-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            font-size: 13.5px;
+            color: #7f1d1d;
+        }
+        
+        .alert-list .alert-item {
+            padding: 6px 0;
+            padding-left: 18px;
+            position: relative;
+        }
+        
+        .alert-list .alert-item::before {
+            content: "✗";
+            position: absolute;
+            left: 0;
+            color: #dc2626;
+            font-weight: 700;
+        }
+        
+        /* 업력 표 */
+        .level-table {
+            background: white;
+            border: 1px solid #e8eaed;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-top: 12px;
+        }
+        
+        .level-row {
+            display: grid;
+            grid-template-columns: 130px 1fr;
+            border-bottom: 1px solid #f1f3f5;
+        }
+        
+        .level-row:last-child {
+            border-bottom: none;
+        }
+        
+        .level-label {
+            background: #f9fafb;
+            padding: 10px 14px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #374151;
+            display: flex;
+            align-items: center;
+        }
+        
+        .level-label.danger {
+            background: #fef2f2;
+            color: #991b1b;
+        }
+        
+        .level-content {
+            padding: 10px 14px;
+            font-size: 13.5px;
+            color: #4b5563;
+        }
+
+        /* 업력 1년 미만 강조 */
+        .level-row.under-1yr .level-label {
+            background: #fef2f2;
+            color: #991b1b;
+        }
+
+        .level-row.under-1yr .level-content {
+            background: #fff5f5;
+            color: #7f1d1d;
+            font-weight: 600;
+        }
+
+        .under-1yr-badge {
+            display: inline-block;
+            background: #dc2626;
+            color: white;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 2px 7px;
+            border-radius: 4px;
+            margin-left: 6px;
+            letter-spacing: 0.3px;
+        }
+        
+        /* 고위험 업종 강조 박스 */
+        .high-risk-info {
+            margin-top: 14px;
+            padding: 14px 16px;
+            background: linear-gradient(135deg, #fff1f2 0%, #fef2f2 100%);
+            border: 2px solid #fca5a5;
+            border-radius: 10px;
+            font-size: 13px;
+            color: #7f1d1d;
+        }
+        
+        .high-risk-info .high-risk-title {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 800;
+            color: #b91c1c;
+            margin-bottom: 10px;
+            letter-spacing: -0.3px;
+        }
+
+        .high-risk-info .high-risk-title .badge {
+            background: #dc2626;
+            color: white;
+            font-size: 11px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+
+        .high-risk-categories {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .high-risk-cat {
+            background: white;
+            border: 1px solid #fca5a5;
+            border-radius: 8px;
+            padding: 10px 12px;
+        }
+
+        .high-risk-cat .cat-name {
+            font-size: 12.5px;
+            font-weight: 800;
+            color: #991b1b;
+            margin-bottom: 4px;
+        }
+
+        .high-risk-cat .cat-detail {
+            font-size: 11.5px;
+            color: #6b7280;
+            line-height: 1.5;
+        }
+
+        .high-risk-cat .cat-warn {
+            font-size: 11.5px;
+            color: #b91c1c;
+            font-weight: 600;
+            margin-top: 3px;
+        }
+
+        .high-risk-cat .cat-check {
+            font-size: 11.5px;
+            color: #374151;
+            margin-top: 4px;
+            line-height: 1.5;
+        }
+
+        .reject-badge {
+            display: inline-block;
+            background: #dc2626;
+            color: white;
+            font-size: 10.5px;
+            font-weight: 700;
+            padding: 1px 6px;
+            border-radius: 3px;
+        }
+
+        /* 외부검색 강조 */
+        .search-required-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: #dc2626;
+            color: white;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+        
+        /* 납부능력 박스 */
+        .capacity-box {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        
+        .capacity-card {
+            background: white;
+            border: 1px solid #e8eaed;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        
+        .capacity-card .label {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 5px;
+            margin-bottom: 12px;
+        }
+        
+        .capacity-card.personal .label {
+            background: #ede9fe;
+            color: #5b21b6;
+        }
+        
+        .capacity-card.business .label {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+        
+        .capacity-card .body {
+            font-size: 13.5px;
+            color: #374151;
+            line-height: 1.8;
+        }
+        
+        .capacity-card .body .item {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            padding: 2px 0;
+        }
+        
+        /* 스크립트 */
+        .script-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        
+        .script-card {
+            border-radius: 12px;
+            padding: 22px;
+            border: 1px solid;
+        }
+        
+        .script-card.ok {
+            background: #f0fdf4;
+            border-color: #bbf7d0;
+        }
+        
+        .script-card.ng {
+            background: #fef2f2;
+            border-color: #fecaca;
+        }
+        
+        .script-card .script-label {
+            display: inline-block;
+            font-size: 13px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 5px;
+            margin-bottom: 12px;
+        }
+        
+        .script-card.ok .script-label {
+            background: #16a34a;
+            color: white;
+        }
+        
+        .script-card.ng .script-label {
+            background: #dc2626;
+            color: white;
+        }
+        
+        .script-card .script-text {
+            font-size: 14px;
+            line-height: 1.85;
+            color: #1f2937;
+        }
+        
+        /* 미납이력 강조 노트 */
+        .script-note {
+            margin-top: 12px;
+            padding: 12px 14px;
+            background: #fffbeb;
+            border: 2px solid #f59e0b;
+            border-radius: 8px;
+            font-size: 13px;
+            color: #92400e;
+            font-weight: 700;
+            display: flex;
+            align-items: flex-start;
+            gap: 6px;
+        }
+
+        .script-note-icon {
+            font-size: 15px;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+        
+        /* CRM */
+        .crm-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        
+        .crm-card {
+            background: #fafbfc;
+            border: 1px solid #e8eaed;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        
+        .crm-card .crm-label {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 5px;
+            margin-bottom: 12px;
+        }
+        
+        .crm-card.ok .crm-label {
+            background: #d1fae5;
+            color: #065f46;
+        }
+        
+        .crm-card.ng .crm-label {
+            background: #fee2e2;
+            color: #991b1b;
+        }
+        
+        .crm-example {
+            background: white;
+            border: 1px solid #e8eaed;
+            border-radius: 6px;
+            padding: 8px 12px;
+            margin-bottom: 6px;
+            font-size: 12.5px;
+            font-family: "SF Mono", Consolas, monospace;
+            color: #374151;
+        }
+        
+        .crm-example:last-child {
+            margin-bottom: 0;
+        }
+        
+        /* 푸터 주의사항 */
+        .footer {
+            background: #fafbfc;
+            border-top: 1px solid #e8eaed;
+            padding: 28px 48px;
+        }
+        
+        .footer-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #1a1d23;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        
+        .footer-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px 24px;
+            font-size: 13px;
+            color: #4b5563;
+        }
+        
+        .footer-list .footer-item {
+            padding: 4px 0;
+            padding-left: 16px;
+            position: relative;
+            line-height: 1.6;
+        }
+        
+        .footer-list .footer-item::before {
+            content: "•";
+            position: absolute;
+            left: 4px;
+            color: #9ca3af;
+        }
+        
+        .footer-list .footer-item.highlight {
+            color: #b91c1c;
+            font-weight: 600;
+        }
+
+        /* 6번 카드 플로우 스타일 */
+        .card-flow {
+            border: 2px solid #c7d2fe;
+            background: #f8f9ff;
+        }
+
+        .flow-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            margin-top: 4px;
+        }
+
+        .flow-step {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px 16px;
+            border-radius: 10px;
+            font-size: 13.5px;
+        }
+
+        .flow-step.step-required {
+            background: #fef2f2;
+            border: 1px solid #fca5a5;
+        }
+
+        .flow-step.step-next {
+            background: #eff6ff;
+            border: 1px solid #93c5fd;
+        }
+
+        .flow-icon {
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .flow-label {
+            font-weight: 800;
+            color: #1a1d23;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .flow-step.step-required .flow-label {
+            color: #b91c1c;
+        }
+
+        .flow-step.step-next .flow-label {
+            color: #1e40af;
+        }
+
+        .flow-desc {
+            font-size: 12.5px;
+            color: #6b7280;
+            margin-left: 4px;
+        }
+
+        .flow-arrow-down {
+            font-size: 20px;
+            color: #4338ca;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        /* 업력 1년 미만 알림 */
+        .under-1yr-notice {
+            margin-top: 8px;
+            padding: 8px 14px;
+            background: #fef2f2;
+            border: 1.5px solid #fca5a5;
+            border-radius: 7px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #b91c1c;
+        }
+
+        /* 6번 카드 업력 플로우 */
+        .biz-flow {
+            margin-top: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .biz-flow-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            font-size: 13.5px;
+            color: #374151;
+        }
+
+        .biz-flow-arrow {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: #6b7280;
+            padding-left: 32px;
+        }
+
+        .biz-flow-arrow::before {
+            content: "↳";
+            color: #4338ca;
+            font-weight: 700;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .check-grid, .alert-list, .capacity-box, .script-grid, .crm-grid, .footer-list, .high-risk-categories {
+                grid-template-columns: 1fr;
+            }
+            .content, .header, .footer {
+                padding-left: 24px;
+                padding-right: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 헤더 (배지 제거) -->
+        <div class="header">
+            <h1>렌탈 5대 이상 상담사 자체 판단 매뉴얼</h1>
+            <div class="header-rules">
+                <span class="rule-chip ok"><strong>O</strong> 5대 이상 진행 가능</span>
+                <span class="rule-chip ng"><strong>X</strong> 4대까지만 진행 가능</span>
+            </div>
+        </div>
+        
+        <div class="content">
+            <!-- 공통 확인 -->
+            <div class="section">
+                <div class="section-header">
+                    <span class="section-icon">🔹</span>
+                    <span class="section-title">공통 확인</span>
+                    <span class="section-subtitle">개인·사업자 모두 적용</span>
+                </div>
+                
+                <div class="check-grid">
+                    <div class="check-card">
+                        <div class="card-header">
+                            <span class="card-num">1</span>
+                            <span class="card-title">과거 미납금/신용불가 이력</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="item"><span class="tag ok">O</span><span class="item-text">이력 없음 + 신청이유 합리적</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">이력 있음</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="check-card">
+                        <div class="card-header">
+                            <span class="card-num">2</span>
+                            <span class="card-title">환수필요 / 고소필요 탭 존재</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="item"><span class="tag ok">O</span><span class="item-text">탭 없음 + 신청이유 합리적</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">해당 있음 → 환수·고소건 해결 후 진행 가능 안내</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="check-card">
+                        <div class="card-header">
+                            <span class="card-num">3</span>
+                            <span class="card-title">기존 렌탈건 존재 시 (상부점 확인 필수)</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="item"><span class="tag ok">O</span><span class="item-text">미납 없음 + 추가 신청이유 합리적</span></div>
+                            <div class="item"><span class="tag ok">O</span><span class="item-text">계약서 1년 이상 경과 + 특이사항 없음</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">미납 있음 (고객에게 직접 언급 금지)</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="check-card">
+                        <div class="card-header">
+                            <span class="card-num">4</span>
+                            <span class="card-title">위험 신호 (하나라도 해당 시 X)</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">사은품 금액에 비정상 집착</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">5대 이상 전체 제품 1년 이내 양도양수 가능 여부 문의</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">타인명의 사은품 수령 문의</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">재판매·전매 의심 발언</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">설치 환경 설명 불분명/회피</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 개인 명의 -->
+            <div class="section">
+                <div class="section-header">
+                    <span class="section-icon">🔹</span>
+                    <span class="section-title">개인 명의 추가 확인</span>
+                </div>
+                
+                <div class="check-grid single">
+                    <div class="check-card">
+                        <div class="card-header">
+                            <span class="card-num">5</span>
+                            <span class="card-title">설치 장소 및 수량 확인</span>
+                        </div>
+                        <div class="card-body">
+                            <!-- O 항목 먼저 -->
+                            <div class="item"><span class="tag ok">O</span><span class="item-text">가정집/원룸에 다른 제품 구성 (정수기·공청기·비데 등)</span></div>
+                            <div class="item"><span class="tag ok">O</span><span class="item-text">여러 장소 분산 설치 (각 장소별 합리적 수량)</span></div>
+                            <div class="item"><span class="tag ok">O</span><span class="item-text">다가구/다세대 각 층별 설치 (건물주)</span></div>
+                            <!-- X 항목 아래 -->
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">오피스텔/원룸 등 소형 주거지에 동일 제품 3대 이상</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">친구/지인 대신 신청 (명의 분산 의심)</span></div>
+                            
+                            <div class="examples">
+                                <div class="ex-item ok">신혼집에 정수기·공청기·비데·매트리스·프레임</div>
+                                <div class="ex-item ok">본인 집 + 부모님 집 각 정수기·공청기·비데 1대씩 (총 6대)</div>
+                                <div class="ex-item ok">건물주가 각 세대마다 정수기 1대씩 (5세대 = 5대)</div>
+                                <div class="ex-item ng">원룸에 정수기 3대 이상</div>
+                                <div class="ex-item ng">"방마다 정수기 1대씩 4대 설치하고 싶어요"</div>
+                                <div class="ex-item ng">"친구 집에 대신 놓아주려고요"</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 사업자 명의 -->
+            <div class="section">
+                <div class="section-header">
+                    <span class="section-icon">🔹</span>
+                    <span class="section-title">사업자 / 사업장 명의 추가 확인</span>
+                </div>
+                
+                <div class="check-grid">
+                    <div class="check-card card-flow">
+                        <div class="card-header">
+                            <span class="card-num">6</span>
+                            <span class="card-title">사업자등록증 수취 (필수)</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="flow-box">
+                                <div class="flow-step step-required">
+                                    <span class="flow-icon">📄</span>
+                                    <span class="flow-label">선 수취</span>
+                                    <span class="flow-desc">사업자등록증 수취 완료 전까지 접수 진행 불가</span>
+                                </div>
+                                <div class="flow-arrow-down">↓</div>
+                                <div class="flow-step step-next">
+                                    <span class="flow-icon">🔍</span>
+                                    <span class="flow-label">수취 후 추가 검증 진행</span>
+                                    <span class="flow-desc">7~11번 업력 및 세부 검증 순서대로 진행</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="check-card">
+                        <div class="card-header">
+                            <span class="card-num">7</span>
+                            <span class="card-title">업종과 제품 구성 일치 여부</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="item"><span class="tag ok">O</span><span class="item-text">업종에서 실제 필요한 제품 구성</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">업종과 제품 불일치</span></div>
+                            
+                            <div class="examples">
+                                <div class="ex-item ok">카페: 정수기 2대 + 제빙기 1대 + 공청기 3대</div>
+                                <div class="ex-item ok">병원: 층별 정수기 5대 + 공청기 5대</div>
+                                <div class="ex-item ok">프랜차이즈: 5개 지점 각 정수기 1~2대씩</div>
+                                <div class="ex-item ng">1인 사무실에 안마의자 5대</div>
+                                <div class="ex-item ng">IT 회사(직원 10명)에 TV 20대</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="check-card" style="grid-column: 1 / -1;">
+                        <div class="card-header">
+                            <span class="card-num">8</span>
+                            <span class="card-title">업력 확인 및 세부 검증</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="level-table">
+                                <div class="level-row">
+                                    <div class="level-label">업력 3년 이상</div>
+                                    <div class="level-content">고위험 업종 아님 → <span class="tag ok">O</span> &nbsp;/&nbsp; 고위험 업종 → 9번 진행</div>
+                                </div>
+                                <div class="level-row">
+                                    <div class="level-label">업력 1~3년</div>
+                                    <div class="level-content">저위험 → <span class="tag ok">O</span> &nbsp;/&nbsp; 고위험 → 9~10번 모두 체크 필요</div>
+                                </div>
+                                <div class="level-row under-1yr">
+                                    <div class="level-label">업력 1년 미만</div>
+                                    <div class="level-content">고위험 → <span class="tag ng">X</span> &nbsp;/&nbsp; 저위험 + 실체 명확 → <span class="tag ok">O</span></div>
+                                </div>
+                            </div>
+                            <div class="under-1yr-notice">⚠ 업력 1년 미만 — 상세 검증 필수</div>
+                            
+                            <!-- 고위험 업종 강조 박스 -->
+                            <div class="high-risk-info">
+                                <div class="high-risk-title">
+                                    <span>⚠ 고위험 업종</span>
+                                    <span class="badge">반드시 확인</span>
+                                </div>
+                                <div class="high-risk-categories">
+                                    <div class="high-risk-cat">
+                                        <div class="cat-name">🏠 부동산 관련</div>
+                                        <div class="cat-detail">부동산중개업·공인중개사·분양대행·임대업</div>
+                                        <div class="cat-warn">⚠ 빈 매물에 설치 후 사은품만 챙기고 철수 주의</div>
+                                        <div class="cat-check">· 실제 사무실 vs 설치 주소 일치 확인<br>· 로드뷰로 사무실 실체 확인<br>· 설치 장소가 "관리 중인 매물"→ 매물 증빙 요청<br>· 5대 이상 시 설치 현장 사진 필수 → 거부/미제출 시 <span class="reject-badge">반려</span></div>
+                                    </div>
+                                    <div class="high-risk-cat">
+                                        <div class="cat-name">🛒 온라인 판매업 (쿠팡/네이버 셀러)</div>
+                                        <div class="cat-detail">통신판매업·e커머스·온라인쇼핑몰</div>
+                                        <div class="cat-warn">⚠ 렌탈 제품 중고 판매 목적 주의</div>
+                                        <div class="cat-check">· 사업장 주소 = 자택이면 재판매 구분 어려움<br>· 생활가전 판매 관련 업종은 특히 주의<br>· 사은품 집착 또는 1년 이내 양도양수 발언 → <span class="reject-badge">반려</span></div>
+                                    </div>
+                                    <div class="high-risk-cat">
+                                        <div class="cat-name">💼 1인 컨설팅 / 프리랜서</div>
+                                        <div class="cat-detail">경영컨설팅·마케팅대행·디자인</div>
+                                        <div class="cat-warn">⚠ 실질 개인인데 세금 목적 사업자만 낸 경우</div>
+                                        <div class="cat-check">· 1인 사업자 + 5대 이상 = 의심<br>· 자택 주소 시 개인명의와 동일하게 판단<br>· 직원 수·사무실 규모 대비 납득 안 되면 <span class="reject-badge">반려</span></div>
+                                    </div>
+                                    <div class="high-risk-cat">
+                                        <div class="cat-name">👷 일용직 알선 / 인력파견</div>
+                                        <div class="cat-detail">건설 일용직·청소용역·경비용역</div>
+                                        <div class="cat-warn">⚠ 사업장 실체 없고 명의만 있는 경우 많음</div>
+                                        <div class="cat-check">· 사무실 실체 확인 필수 (로드뷰+웹 검색)<br>· "현장 사무실" 명목 → 현장 주소 특정+사진 요청<br>· 검색해도 안 나오면 <span class="reject-badge">반려</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="examples" style="margin-top: 12px;">
+                                <div class="ex-item ok">신규 오픈 병원 (네이버 검색 시 정보 확인됨)</div>
+                                <div class="ex-item ok">프랜차이즈 가맹점 (본사 확인 가능)</div>
+                                <div class="ex-item ok">대형 음식점 (인스타·네이버 예약 가능)</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="check-card">
+                        <div class="card-header">
+                            <span class="card-num">9</span>
+                            <span class="card-title">외부 검색 확인</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="search-required-badge">🔍 업력 1~3년 + 고위험 업종 시 필수</div>
+                            <div class="item"><span class="tag ok">O</span><span class="item-text">네이버/구글에서 사업장 확인됨 + 신청사유 타당</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">실체 불분명 및 검색 결과 미확인 + 신청사유 애매한 경우</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="check-card">
+                        <div class="card-header">
+                            <span class="card-num">10</span>
+                            <span class="card-title">로드뷰 사업장 실체 확인</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="item"><span class="tag ok">O</span><span class="item-text">로드뷰에서 사업장 건물·간판 확인됨</span></div>
+                            <div class="item"><span class="tag next">→</span><span class="item-text">확인 어려움 → 11번 진행</span></div>
+                            <div class="item"><span class="tag ng">X</span><span class="item-text">건물 없음 / 폐업 흔적</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 납부능력 확인 -->
+            <div class="section">
+                <div class="section-header">
+                    <span class="section-icon">🔹</span>
+                    <span class="section-title">납부 능력 및 실체 확인</span>
+                    <span class="section-subtitle">개인·사업자 공통 (판단 애매 시 필수)</span>
+                </div>
+                
+                <div class="check-card" style="background: white;">
+                    <div class="card-header">
+                        <span class="card-num">11</span>
+                        <span class="card-title">주소 확인 후 로드뷰 / 사진 검증</span>
+                    </div>
+                    
+                    <div class="capacity-box" style="margin-top: 8px;">
+                        <div class="capacity-card personal">
+                            <span class="label">개인 명의</span>
+                            <div class="body">
+                                <div class="item"><span class="tag ok">O</span><span class="item-text">일반 주택/아파트 실체 확인됨</span></div>
+                                <div class="item"><span class="tag ok">O</span><span class="item-text">납부능력 있어 보이는 저택/대형 주택</span></div>
+                                <div class="item"><span class="tag ng">X</span><span class="item-text">현저히 낙후 / 폐가 수준</span></div>
+                                <div class="item"><span class="tag next">→</span><span class="item-text">확인 어려움 → 사진 요청<br>(제출 O / 거부 X)</span></div>
+                            </div>
+                        </div>
+                        
+                        <div class="capacity-card business">
+                            <span class="label">사업자 명의</span>
+                            <div class="body">
+                                <div class="item"><span class="tag next">!</span><span class="item-text">10대 이상 + 고위험 업종 → 사진 필수</span></div>
+                                <div class="item"><span class="tag ok">O</span><span class="item-text">사진 제출 + 실체 확인됨</span></div>
+                                <div class="item"><span class="tag ng">X</span><span class="item-text">현장 사진 제출 불가 또는 실체 불분명</span></div>
+                                <div class="item"><span class="tag ng">X</span><span class="item-text">사진 수취했으나 현장 사진 애매한 경우 <span class="reject-badge">반려</span></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 고객 응대 스크립트 -->
+            <div class="section">
+                <div class="section-header">
+                    <span class="section-icon">💬</span>
+                    <span class="section-title">고객 응대 스크립트</span>
+                </div>
+                
+                <div class="script-grid">
+                    <div class="script-card ok">
+                        <span class="script-label">✓ 5대 이상 진행 가능 시</span>
+                        <div class="script-text">
+                            "고객님, 내부 품의 결과 렌탈 접수 가능하세요!<br><br>
+                            다만 렌탈사에서 추가 심사 진행 되니 참고 부탁드리며,<br>
+                            문의주신 상품 진행 도와드리겠습니다."
+                        </div>
+                    </div>
+                    
+                    <div class="script-card ng">
+                        <span class="script-label">✗ 4대까지만 가능 시</span>
+                        <div class="script-text">
+                            "고객님! 문의주셨던 렌탈 상품 5대 이상 진행 가능한지 품의 진행해보았는데요, 아쉽게도 심사 기준상 현재는 4대까지만 진행이 가능하세요.<br>
+                            현재 문의주신 상품 중 가장 필요한 제품 4개 우선 진행 후, 추가 진행은 6개월 후 재품의 진행 도와드리겠습니다."
+                        </div>
+                        <div class="script-note">
+                            <span class="script-note-icon">⚠️</span>
+                            <span><strong>미납 이력 있을 경우:</strong> 고객에게 '미납' 직접 언급 절대 금지<br>→ 위 동일 스크립트로만 안내</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- CRM 기록 -->
+            <div class="section">
+                <div class="section-header">
+                    <span class="section-icon">📝</span>
+                    <span class="section-title">CRM 기록 방법</span>
+                    <span class="section-subtitle">필수 · 반려 시 특히 상세히</span>
+                </div>
+                
+                <div class="crm-grid">
+                    <div class="crm-card ok">
+                        <span class="crm-label">진행 건</span>
+                        <div class="crm-example">★5건이상 합리적 진행 사유 확인</div>
+                        <div class="crm-example">★5건이상 사업장 필요 합리적 사유</div>
+                    </div>
+                    
+                    <div class="crm-card ng">
+                        <span class="crm-label">반려 건</span>
+                        <div class="crm-example">★5대 이상 진행 반려 - 기존 코웨이 제품 미납이력 확인</div>
+                        <div class="crm-example">★5대 이상 진행 반려 - 사은품 목적 과진행 희망</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 푸터 -->
+        <div class="footer">
+            <div class="footer-title">⚠️ 주의사항</div>
+            <div class="footer-list">
+                <div class="footer-item">모든 5건 이상 건은 판단 근거를 CRM에 필수 기재</div>
+                <div class="footer-item">절차 미준수·검수 미이행 시 패널티 부과 예정</div>
+                <div class="footer-item">녹취상 의심 정황 있음에도 진행 시 책임 소재 발생</div>
+                <div class="footer-item highlight">판단이 애매하면 → 4대까지만 진행이 원칙</div>
+                <div class="footer-item">15대 이상 대량 신청 시 → 관리자 도움 요청 가능</div>
+                <div class="footer-item">단, 기준 명확히 충족 시 즉시 진행 O</div>
+            </div>
+        </div>
+    </div>
+
+
+</body></html>
